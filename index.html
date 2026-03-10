@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>김시찬 - 명함</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- 야구장 잔디 패턴 배경 -->
+<canvas id="fieldBg" style="position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;"></canvas>
+
+<!-- 배경 파티클 -->
+<div class="bg-particles" id="particles"></div>
+
+<!-- 명함 -->
+<div class="card-wrapper" id="cardWrapper">
+  <div class="card" id="card">
+
+    <!-- 로고 -->
+    <div class="avatar-wrap">
+      <div class="avatar-ring"></div>
+      <img id="face" src="knu-logo.png" alt="공주대학교" width="120" height="120" />
+    </div>
+
+    <!-- 이름 -->
+    <div class="name">김시찬</div>
+
+    <!-- 직업 배지 -->
+    <div class="job-badge">대 학 생</div>
+
+    <div class="divider"></div>
+
+    <!-- 한줄 소개 -->
+    <p class="bio">
+      지리학으로 세상을 읽고,<br>
+      야구 데이터로 경기를 분석합니다.<br>
+      공간과 숫자 사이 어딘가를 탐구 중.
+    </p>
+
+    <!-- 이메일 -->
+    <a class="contact-row" id="emailBtn" href="mailto:ksc2339@gmail.com">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+      </svg>
+      ksc2339@gmail.com
+    </a>
+
+    <!-- 사이트 링크 -->
+    <a class="contact-row site-row" href="https://infieldreport.com" target="_blank" rel="noopener noreferrer" style="margin-top: 10px;">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M2 12h20"/>
+        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+      </svg>
+      infieldreport.com
+    </a>
+
+    <!-- 네이버 블로그 -->
+    <a class="contact-row blog-row" href="https://m.blog.naver.com/crob2339" target="_blank" rel="noopener noreferrer" style="margin-top: 10px;">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+      </svg>
+      blog.naver.com/crob2339
+    </a>
+
+    <!-- 태그 -->
+    <div class="tags">
+      <span class="tag"># 지리학</span>
+      <span class="tag"># 야구분석</span>
+      <span class="tag"># 세이버메트릭스</span>
+      <span class="tag"># 공간데이터</span>
+      <span class="tag"># 판타지베이스볼</span>
+      <span class="tag"># 뉴욕메츠</span>
+      <span class="tag"># MLB</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- 복사 토스트 -->
+<div class="toast" id="toast">이메일이 클립보드에 복사되었습니다 ✓</div>
+
+<script src="main.js"></script>
+</body>
+</html>
